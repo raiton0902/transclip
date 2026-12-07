@@ -1,0 +1,59 @@
+# --- TransClip: generated transcripts & edits ---------------------------
+# transcribe.py writes these into --outdir. They contain your footage's
+# spoken content, so they should never be committed.
+transcript.srt
+transcript.md
+transcript_timestamped.txt
+transcript_words.json
+transkrip_report.json
+edits.json
+glossary.txt
+
+# audio/video intermediates
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.ass
+*.vtt
+
+# --- Python ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.eggs/
+
+# --- tooling / editor --------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# --- model weights & caches (Whisper / MediaPipe) ----------------------
+models/
+*.bin
+*.onnx
+*.task
+*.tflite
+.cache/
+.cache/huggingface/
+face_landmarker.task
+
+# --- packaged skill bundles --------------------------------------------
+*.zip
